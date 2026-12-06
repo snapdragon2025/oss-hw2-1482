@@ -1,3 +1,3 @@
 project: oss-hw2-1482
 owner: chosanghyeok
-status: draft
+status: main-chosanghyeok
